@@ -1,0 +1,47 @@
+services:
+  # fluentbit:
+  #   image: fluent/fluent-bit:2.1.10
+  #   volumes:
+  #     - ./fluent-bit.conf:/fluent-bit/etc/fluent-bit.conf
+  #     - ./logs:/fluent-bit/logs # your app logs go here
+  #   depends_on:
+  #     - redis
+
+  redis:
+    image: redis:7
+    ports:
+      - "6379:6379"
+
+  feed-logs:
+    build: ./feed_logs # create a small folder with Dockerfile + feed_logs.py
+    environment:
+      - REDIS_HOST=redis
+    volumes:
+      - ./logs:/app/logs
+    depends_on:
+      - redis
+
+  fastapi-worker:
+    build: ./fastapi
+    environment:
+      - REDIS_HOST=redis
+      - DATA_DIR=/data
+      - BATCH_POP=500 # how many logs to pop from Redis at a time
+      - CHUNK_LINES=2000 # compress when a date-bucket has this many lines
+      - ZSTD_LEVEL=10 # 1..22 (10 is a good balance)
+      - ZSTD_THREADS=0 # 0 = auto (use all cores inside container)
+    volumes:
+      - ./compressed:/data
+    ports:
+      - "8000:8000" # expose FastAPI to host
+    depends_on:
+      - redis
+
+  streamlit:
+    build: ./streamlit
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./compressed:/data
+    depends_on:
+      - fastapi-worker

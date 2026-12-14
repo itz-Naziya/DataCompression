@@ -267,19 +267,19 @@ The following figures are extracted from the project report.
 ![Application workflows](images/fg-02-workflows.png)
 
 ## VS Code development and log ingestion
-![VS Code development](images/fig-03-vscode.png)
+![VS Code development](images/fig-03-vscode-development.png)
 
 ## Dashboard overview
-![Dashboard overview](images/fig-04-dashboard.png)
+![Dashboard overview](images/fig-04-dashboard-overview.png)
 
 ## Filtered ERROR log exploration
-![Filtered ERROR logs](images/fig-05-error-logs.png)
+![Filtered ERROR logs](images/fig-05-filtered-error-logs.png)
 
 ## Project structure
 ![Project structure](images/fig-06-project-structure.png)
 
 ## Docker container management
-![Docker containers](images/fig-07-docker.png)
+![Docker containers](images/fig-07-docker-containers.png)
 
 ## Comparative evaluation chart
 ![Comparative evaluation](images/fig-08-comparison.png)

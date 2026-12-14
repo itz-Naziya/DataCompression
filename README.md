@@ -4,8 +4,6 @@
 
 LogLite is a research-oriented log processing and compression project that combines Redis-based buffering, a FastAPI processing service, adaptive codec selection, lightweight JSONL metadata indexing, and a Streamlit dashboard for exploring compressed logs.
 
-> **Project status:** Prototype / research implementation. Some planned capabilities described in the research paper may not yet be fully implemented. See [Implementation notes](#implementation-notes).
-
 ## Overview
 
 Modern applications generate large volumes of operational logs. Storing and searching these logs can increase storage requirements and make investigation slower.

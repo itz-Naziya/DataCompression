@@ -260,35 +260,26 @@ LogLite is developed as a project on real-time log compression, retrieval, and v
 
 The following figures are extracted from the project report.
 
-### System architecture
+## System architecture
+![System architecture](images/architecture.png)
 
-![System architecture](docs/images/fig-01-architecture.png)
+## Application workflows
+![Application workflows](images/workflows.png)
 
-### Application workflows
+## VS Code development and log ingestion
+![VS Code development](images/vscode.png)
 
-![Application workflows](docs/images/fig-02-workflows.png)
+## Dashboard overview
+![Dashboard overview](images/dashboard.png)
 
-### VS Code development and log ingestion
+## Filtered ERROR log exploration
+![Filtered ERROR logs](images/error-logs.png)
 
-![VS Code development and log ingestion](docs/images/fig-03-vscode-development.png)
+## Project structure
+![Project structure](images/project-structure.png)
 
-### Dashboard overview
+## Docker container management
+![Docker containers](images/docker.png)
 
-![Dashboard overview](docs/images/fig-04-dashboard-overview.png)
-
-### Filtered ERROR log exploration
-
-![Filtered ERROR log exploration](docs/images/fig-05-filtered-error-logs.png)
-
-### Project structure
-
-![Project structure](docs/images/fig-06-project-structure.png)
-
-### Docker container management
-
-![Docker container management](docs/images/fig-07-docker-containers.png)
-
-### Comparative evaluation chart
-
-![Comparative evaluation chart](docs/images/fig-08-comparison.png)
-
+## Comparative evaluation chart
+![Comparative evaluation](images/comparison.png)

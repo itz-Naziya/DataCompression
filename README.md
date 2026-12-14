@@ -256,3 +256,39 @@ This repository is an evolving prototype. The implementation should be validated
 
 LogLite is developed as a project on real-time log compression, retrieval, and visualization. Its research direction explores balancing compression efficiency and access speed through priority-aware codec routing and metadata-guided retrieval.
 
+## Screenshots and Figures
+
+The following figures are extracted from the project report.
+
+### System architecture
+
+![System architecture](docs/images/fig-01-architecture.png)
+
+### Application workflows
+
+![Application workflows](docs/images/fig-02-workflows.png)
+
+### VS Code development and log ingestion
+
+![VS Code development and log ingestion](docs/images/fig-03-vscode-development.png)
+
+### Dashboard overview
+
+![Dashboard overview](docs/images/fig-04-dashboard-overview.png)
+
+### Filtered ERROR log exploration
+
+![Filtered ERROR log exploration](docs/images/fig-05-filtered-error-logs.png)
+
+### Project structure
+
+![Project structure](docs/images/fig-06-project-structure.png)
+
+### Docker container management
+
+![Docker container management](docs/images/fig-07-docker-containers.png)
+
+### Comparative evaluation chart
+
+![Comparative evaluation chart](docs/images/fig-08-comparison.png)
+
